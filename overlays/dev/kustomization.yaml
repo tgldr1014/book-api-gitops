@@ -7,4 +7,4 @@ resources:
 images:
   - name: book-api
     newName: tgldr1014/book-api
-    newTag: "08ce44b"
+    newTag: "17fbe16"
